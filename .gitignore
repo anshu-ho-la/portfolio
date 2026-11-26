@@ -1,0 +1,10 @@
+node_modules
+.next
+out
+.vercel
+.idea
+*.log
+.env
+.env*.local
+tsconfig.tsbuildinfo
+commit_queue.ps1
