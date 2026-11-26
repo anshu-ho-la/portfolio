@@ -28,6 +28,6 @@
     "typescript": "^5.7.2"
   },
   "overrides": {
-    "postcss": "$postcss"
+    "postcss": "8.5.28"
   }
 }
