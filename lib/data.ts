@@ -104,13 +104,14 @@ export const PROJECTS: Project[] = [
     architectureSpecs: [
       'Frontend: React 18 + TypeScript + Vite crafted for responsive portrait and desktop card-table ergonomics.',
       'Multiplayer: Supabase + PostgreSQL Realtime channels with server-side validation for authoritative card state.',
-      'Status: Local Callbreak/Kitti multiplayer migrations and edge functions implemented; public deployment pending.',
+      'Status: Deployed on Vercel with Callbreak/Kitti multiplayer migrations and edge functions implemented.',
     ],
     tags: ['React 18', 'TypeScript', 'Vite', 'Supabase', 'Postgres Realtime'],
-    statusLabel: 'LOCAL BUILD · DEPLOY PENDING',
+    statusLabel: 'DEPLOYED · VERCEL LIVE',
     badge: 'ONLINE ROOMS / BOT PRACTICE',
     accentHex: '#7dc99e',
     visual: 'taas',
+    link: 'https://cards-ten-indol.vercel.app/',
   },
   {
     id: 'lovelink',
